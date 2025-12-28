@@ -1,0 +1,30 @@
+{"level":"info","message":"Server is running on port 3000"}
+{"level":"info","message":"::1 - - [27/Dec/2025:16:27:08 +0000] \"GET /health HTTP/1.1\" 200 30 \"-\" \"PostmanRuntime/7.51.0\""}
+{"level":"info","message":"Server is running on port 3000"}
+{"level":"info","message":"Server is running on port 3000"}
+{"level":"info","message":"Server is running on port 3000"}
+{"level":"info","message":"Server is running on port 5000"}
+{"level":"info","message":"::1 - - [27/Dec/2025:16:35:17 +0000] \"GET /health HTTP/1.1\" 200 30 \"-\" \"PostmanRuntime/7.51.0\""}
+{"level":"info","message":"Server is running on port 5000"}
+{"level":"info","message":"Server is running on port 5000"}
+{"level":"info","message":"::1 - - [27/Dec/2025:16:36:09 +0000] \"GET /health HTTP/1.1\" 200 30 \"-\" \"PostmanRuntime/7.51.0\""}
+{"level":"info","message":"Server is running on port 5000"}
+{"level":"info","message":"Server is running on port 3000"}
+{"level":"info","message":"::ffff:172.22.0.1 - - [27/Dec/2025:17:47:02 +0000] \"POST /api/users HTTP/1.1\" 400 40 \"-\" \"PostmanRuntime/7.51.0\""}
+{"level":"info","message":"::ffff:172.22.0.1 - - [27/Dec/2025:17:47:20 +0000] \"GET /api/users HTTP/1.1\" 200 36 \"-\" \"PostmanRuntime/7.51.0\""}
+{"level":"info","message":"::ffff:172.22.0.1 - - [27/Dec/2025:17:47:26 +0000] \"POST /api/users HTTP/1.1\" 400 40 \"-\" \"PostmanRuntime/7.51.0\""}
+{"level":"info","message":"Server is running on port 3000"}
+{"level":"info","message":"::ffff:172.22.0.1 - - [27/Dec/2025:17:49:20 +0000] \"POST /api/users HTTP/1.1\" 201 196 \"-\" \"PostmanRuntime/7.51.0\""}
+{"level":"info","message":"::ffff:172.22.0.1 - - [27/Dec/2025:17:49:26 +0000] \"GET /api/users HTTP/1.1\" 200 208 \"-\" \"PostmanRuntime/7.51.0\""}
+{"level":"info","message":"Server is running on port 3000"}
+{"level":"info","message":"::ffff:172.22.0.1 - - [28/Dec/2025:10:24:31 +0000] \"GET /api/users HTTP/1.1\" 200 208 \"-\" \"PostmanRuntime/7.51.0\""}
+{"level":"info","message":"::ffff:172.22.0.1 - - [28/Dec/2025:10:24:43 +0000] \"POST /api/users HTTP/1.1\" 400 47 \"-\" \"PostmanRuntime/7.51.0\""}
+{"level":"info","message":"::ffff:172.22.0.1 - - [28/Dec/2025:10:24:58 +0000] \"POST /api/users HTTP/1.1\" 201 196 \"-\" \"PostmanRuntime/7.51.0\""}
+{"level":"info","message":"::ffff:172.22.0.1 - - [28/Dec/2025:10:25:02 +0000] \"GET /api/users HTTP/1.1\" 200 381 \"-\" \"PostmanRuntime/7.51.0\""}
+{"level":"info","message":"::ffff:172.22.0.1 - - [28/Dec/2025:10:25:32 +0000] \"POST /api/users HTTP/1.1\" 201 196 \"-\" \"PostmanRuntime/7.51.0\""}
+{"level":"info","message":"::ffff:172.22.0.1 - - [28/Dec/2025:10:25:38 +0000] \"GET /api/users HTTP/1.1\" 200 554 \"-\" \"PostmanRuntime/7.51.0\""}
+{"level":"info","message":"::ffff:172.22.0.1 - - [28/Dec/2025:10:25:51 +0000] \"GET /api/users/6951059ca8eb97103c38a555 HTTP/1.1\" 200 196 \"-\" \"PostmanRuntime/7.51.0\""}
+{"level":"info","message":"::ffff:172.22.0.1 - - [28/Dec/2025:10:26:15 +0000] \"PUT /api/users/6951059ca8eb97103c38a555 HTTP/1.1\" 200 203 \"-\" \"PostmanRuntime/7.51.0\""}
+{"level":"info","message":"::ffff:172.22.0.1 - - [28/Dec/2025:10:26:23 +0000] \"GET /api/users HTTP/1.1\" 200 561 \"-\" \"PostmanRuntime/7.51.0\""}
+{"level":"info","message":"::ffff:172.22.0.1 - - [28/Dec/2025:10:26:52 +0000] \"DELETE /api/users/6951059ca8eb97103c38a555 HTTP/1.1\" 200 26 \"-\" \"PostmanRuntime/7.51.0\""}
+{"level":"info","message":"::ffff:172.22.0.1 - - [28/Dec/2025:10:27:20 +0000] \"GET /api/users HTTP/1.1\" 200 381 \"-\" \"PostmanRuntime/7.51.0\""}
